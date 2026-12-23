@@ -1,0 +1,13 @@
+# Arquivo: .github/workflows/ci.yml
+name: CI-Nuvem-2170
+on: [push, pull_request]
+jobs:
+  validar-api-2170:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install flask pytest
+      - run: pytest -v
