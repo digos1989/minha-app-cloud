@@ -1,0 +1,8 @@
+services:
+  api-2170:
+    build: .
+    image: minha-app-cloud:2170-v2
+    container_name: api-2170
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
